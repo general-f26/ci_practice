@@ -1,0 +1,417 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>PageTurn Books | Find Your Next Great Adventure</title>
+  <!-- Google Fonts: Playfair Display for headers, Inter for UI & body -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,600;0,700;0,800;1,600&display=swap" rel="stylesheet">
+  <!-- Lucide Icons for clean, modern iconography -->
+  <script src="https://unpkg.com/lucide@latest"></script>
+  <link rel="stylesheet" href="../styles/universal.css">
+</head>
+<body>
+
+  <!-- Top Announcement Bar -->
+  <div class="announcement-bar">
+    <p>✨ Free shipping on orders over $35 | Use code <strong>READ20</strong> for 20% off your first purchase</p>
+  </div>
+
+  <!-- Header / Navigation -->
+  <header class="main-header">
+    <div class="header-container">
+      <a href="#" class="logo">
+        <span class="logo-icon"><i data-lucide="book-open"></i></span>
+        <span class="logo-text">PageTurn</span>
+      </a>
+
+      <div class="search-bar-container">
+        <i data-lucide="search" class="search-icon"></i>
+        <input type="text" placeholder="Search books, authors, genres..." aria-label="Search books">
+      </div>
+
+      <nav class="nav-links">
+        <a href="#shop" class="active">Shop All</a>
+        <a href="#bestsellers">Bestsellers</a>
+        <a href="#new-releases">New Releases</a>
+        <a href="#genres">Genres</a>
+        <a href="#deals">Deals</a>
+        <a href="#about">About Us</a>
+      </nav>
+
+      <div class="header-actions">
+        <a href="#cart" class="cart-btn" aria-label="Shopping Cart">
+          <i data-lucide="shopping-cart"></i>
+          <span class="cart-badge">2</span>
+        </a>
+        <a href="#signin" class="btn btn-outline signin-btn">Sign In</a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero Section -->
+    <section class="hero-section">
+      <div class="hero-container">
+        <div class="hero-content">
+          <span class="badge-shipping">
+            <i data-lucide="truck"></i> Free shipping on orders over $35
+          </span>
+          <h1>Find Your Next Great Adventure</h1>
+          <p class="hero-subtext">
+            Explore thousands of curated stories, timeless classics, and new releases handpicked by passionate readers and delivered straight to your door.
+          </p>
+          <div class="hero-cta-group">
+            <a href="#bestsellers" class="btn btn-primary">Browse Collection</a>
+            <a href="#deals" class="btn btn-secondary">Current Deals</a>
+          </div>
+          <div class="hero-stats">
+            <div class="stat-item">
+              <strong>50k+</strong>
+              <span>Titles Available</span>
+            </div>
+            <div class="stat-item">
+              <strong>4.9★</strong>
+              <span>Customer Rating</span>
+            </div>
+            <div class="stat-item">
+              <strong>1-3 Day</strong>
+              <span>Express Delivery</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-visual">
+          <div class="visual-bg-circle"></div>
+          <div class="book-showcase">
+            <div class="hero-book-card book-1">
+              <div class="book-spine"></div>
+              <div class="book-cover color-navy">
+                <span class="book-genre-tag">Bestseller</span>
+                <h3>The Midnight Library</h3>
+                <p class="book-author">Matt Haig</p>
+                <div class="book-illustration">
+                  <div class="window-light"></div>
+                  <div class="tiny-stars"></div>
+                </div>
+              </div>
+            </div>
+            <div class="hero-book-card book-2">
+              <div class="book-spine"></div>
+              <div class="book-cover color-coral">
+                <span class="book-genre-tag">Fiction</span>
+                <h3>Lessons in Chemistry</h3>
+                <p class="book-author">Bonnie Garmus</p>
+                <div class="book-illustration">
+                  <div class="chemical-flask"></div>
+                </div>
+              </div>
+            </div>
+            <div class="hero-book-card book-3">
+              <div class="book-spine"></div>
+              <div class="book-cover color-teal">
+                <span class="book-genre-tag">Award Winner</span>
+                <h3>Tomorrow, and Tomorrow, and Tomorrow</h3>
+                <p class="book-author">Gabrielle Zevin</p>
+                <div class="book-illustration">
+                  <div class="pixel-art"></div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Genre Categories Strip -->
+    <section class="categories-section" id="genres">
+      <div class="categories-container">
+        <button class="category-tag active">
+          <i data-lucide="book-open"></i> Fiction
+        </button>
+        <button class="category-tag">
+          <i data-lucide="compass"></i> Mystery & Thriller
+        </button>
+        <button class="category-tag">
+          <i data-lucide="sparkles"></i> Sci-Fi & Fantasy
+        </button>
+        <button class="category-tag">
+          <i data-lucide="user"></i> Biography & Memoir
+        </button>
+        <button class="category-tag">
+          <i data-lucide="feather"></i> Young Adult
+        </button>
+        <button class="category-tag">
+          <i data-lucide="trending-up"></i> Self-Improvement
+        </button>
+        <button class="category-tag">
+          <i data-lucide="smile"></i> Children's Books
+        </button>
+      </div>
+    </section>
+
+    <!-- Curated Bestsellers Section -->
+    <section class="bestsellers-section" id="bestsellers">
+      <div class="section-container">
+        <div class="section-header">
+          <div>
+            <h2 class="section-title">Curated Bestsellers</h2>
+            <p class="section-subtitle">The most read and loved stories this week</p>
+          </div>
+          <a href="#shop" class="view-all-link">View All Bestsellers <i data-lucide="arrow-right"></i></a>
+        </div>
+
+        <div class="books-grid">
+          <!-- Book 1 -->
+          <article class="book-item-card">
+            <div class="book-card-image-wrapper">
+              <div class="book-thumbnail bg-amber-soft">
+                <div class="book-spine-3d"></div>
+                <div class="thumbnail-cover">
+                  <div class="cover-art-overlay time-art"></div>
+                  <span class="card-genre">Fiction</span>
+                  <h4 class="thumb-title">The Echoes of Time</h4>
+                  <p class="thumb-author">Clara Vance</p>
+                </div>
+              </div>
+              <button class="wishlist-btn" aria-label="Add to wishlist"><i data-lucide="heart"></i></button>
+            </div>
+            <div class="book-card-info">
+              <h3 class="book-title">The Echoes of Time</h3>
+              <p class="book-author-meta">by Clara Vance</p>
+              <div class="rating-box">
+                <i data-lucide="star" class="star-filled"></i>
+                <span class="rating-value">4.8</span>
+                <span class="review-count">(1,240)</span>
+              </div>
+              <div class="card-price-row">
+                <span class="book-price">$14.99</span>
+                <span class="original-price">$18.99</span>
+              </div>
+              <button class="btn btn-add-cart">
+                <i data-lucide="shopping-cart"></i> Add to Cart
+              </button>
+            </div>
+          </article>
+
+          <!-- Book 2 -->
+          <article class="book-item-card">
+            <div class="book-card-image-wrapper">
+              <div class="book-thumbnail bg-blue-soft">
+                <div class="book-spine-3d"></div>
+                <div class="thumbnail-cover">
+                  <div class="cover-art-overlay horizon-art"></div>
+                  <span class="card-genre">Adventure</span>
+                  <h4 class="thumb-title">Beyond the Horizon</h4>
+                  <p class="thumb-author">James K. Reed</p>
+                </div>
+              </div>
+              <button class="wishlist-btn" aria-label="Add to wishlist"><i data-lucide="heart"></i></button>
+            </div>
+            <div class="book-card-info">
+              <h3 class="book-title">Beyond the Horizon</h3>
+              <p class="book-author-meta">by James K. Reed</p>
+              <div class="rating-box">
+                <i data-lucide="star" class="star-filled"></i>
+                <span class="rating-value">4.9</span>
+                <span class="review-count">(892)</span>
+              </div>
+              <div class="card-price-row">
+                <span class="book-price">$16.50</span>
+              </div>
+              <button class="btn btn-add-cart">
+                <i data-lucide="shopping-cart"></i> Add to Cart
+              </button>
+            </div>
+          </article>
+
+          <!-- Book 3 -->
+          <article class="book-item-card">
+            <div class="book-card-image-wrapper">
+              <div class="book-thumbnail bg-green-soft">
+                <div class="book-spine-3d"></div>
+                <div class="thumbnail-cover">
+                  <div class="cover-art-overlay nature-art"></div>
+                  <span class="card-genre">Nature & Science</span>
+                  <h4 class="thumb-title">The Hidden Language of Trees</h4>
+                  <p class="thumb-author">Elena Rostova</p>
+                </div>
+              </div>
+              <button class="wishlist-btn" aria-label="Add to wishlist"><i data-lucide="heart"></i></button>
+            </div>
+            <div class="book-card-info">
+              <h3 class="book-title">The Hidden Language of Trees</h3>
+              <p class="book-author-meta">by Elena Rostova</p>
+              <div class="rating-box">
+                <i data-lucide="star" class="star-filled"></i>
+                <span class="rating-value">4.7</span>
+                <span class="review-count">(516)</span>
+              </div>
+              <div class="card-price-row">
+                <span class="book-price">$15.99</span>
+                <span class="original-price">$19.95</span>
+              </div>
+              <button class="btn btn-add-cart">
+                <i data-lucide="shopping-cart"></i> Add to Cart
+              </button>
+            </div>
+          </article>
+
+          <!-- Book 4 -->
+          <article class="book-item-card">
+            <div class="book-card-image-wrapper">
+              <div class="book-thumbnail bg-purple-soft">
+                <div class="book-spine-3d"></div>
+                <div class="thumbnail-cover">
+                  <div class="cover-art-overlay chase-art"></div>
+                  <span class="card-genre">Thriller</span>
+                  <h4 class="thumb-title">Chasing Tomorrow</h4>
+                  <p class="thumb-author">Marcus Chen</p>
+                </div>
+              </div>
+              <button class="wishlist-btn" aria-label="Add to wishlist"><i data-lucide="heart"></i></button>
+            </div>
+            <div class="book-card-info">
+              <h3 class="book-title">Chasing Tomorrow</h3>
+              <p class="book-author-meta">by Marcus Chen</p>
+              <div class="rating-box">
+                <i data-lucide="star" class="star-filled"></i>
+                <span class="rating-value">4.8</span>
+                <span class="review-count">(643)</span>
+              </div>
+              <div class="card-price-row">
+                <span class="book-price">$13.99</span>
+              </div>
+              <button class="btn btn-add-cart">
+                <i data-lucide="shopping-cart"></i> Add to Cart
+              </button>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Why Shop With Us / Features Section -->
+    <section class="features-section" id="about">
+      <div class="section-container">
+        <h2 class="features-heading">Why Shop With Us</h2>
+        <div class="features-grid">
+          <div class="feature-card">
+            <div class="feature-icon-wrapper">
+              <i data-lucide="truck"></i>
+            </div>
+            <h3>Fast Delivery</h3>
+            <p>Free standard shipping on orders over $35. Carefully packed, trackable directly to your door.</p>
+          </div>
+          <div class="feature-card">
+            <div class="feature-icon-wrapper">
+              <i data-lucide="award"></i>
+            </div>
+            <h3>Curated Selection</h3>
+            <p>Handpicked literary treasures, independent press titles, and reader favorites curated by book lovers.</p>
+          </div>
+          <div class="feature-card">
+            <div class="feature-icon-wrapper">
+              <i data-lucide="leaf"></i>
+            </div>
+            <h3>Eco-Friendly</h3>
+            <p>100% recycled packaging materials and carbon-neutral shipping options for every order.</p>
+          </div>
+          <div class="feature-card">
+            <div class="feature-icon-wrapper">
+              <i data-lucide="gem"></i>
+            </div>
+            <h3>Reader Rewards</h3>
+            <p>Earn points on every book purchased. Redeem points for free books, early access, and merch.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Newsletter Section -->
+    <section class="newsletter-section">
+      <div class="newsletter-container">
+        <div class="newsletter-content">
+          <span class="newsletter-badge">THE BOOK CLUB</span>
+          <h2>Join Our Reader Community</h2>
+          <p>Subscribe to get weekly reading lists, author interviews, and secret subscriber-only deals.</p>
+          <form class="newsletter-form" onsubmit="event.preventDefault(); alert('Welcome to the PageTurn Book Club!');">
+            <input type="email" placeholder="Enter your email address" required aria-label="Email address">
+            <button type="submit" class="btn btn-primary">Subscribe</button>
+          </form>
+          <p class="newsletter-subtext">No spam. Unsubscribe anytime. View our Privacy Policy.</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="footer-container">
+      <div class="footer-brand-col">
+        <div class="logo">
+          <span class="logo-icon"><i data-lucide="book-open"></i></span>
+          <span class="logo-text">PageTurn</span>
+        </div>
+        <p class="footer-desc">Your online neighborhood bookshop. Bringing people and stories together since 2021.</p>
+        <div class="social-links">
+          <a href="#" aria-label="Instagram"><i data-lucide="instagram"></i></a>
+          <a href="#" aria-label="Twitter"><i data-lucide="twitter"></i></a>
+          <a href="#" aria-label="Facebook"><i data-lucide="facebook"></i></a>
+        </div>
+      </div>
+
+      <div class="footer-links-col">
+        <h3>Explore</h3>
+        <ul>
+          <li><a href="#shop">All Books</a></li>
+          <li><a href="#bestsellers">Bestsellers</a></li>
+          <li><a href="#new-releases">New Arrivals</a></li>
+          <li><a href="#genres">Book Genres</a></li>
+          <li><a href="#deals">Gift Cards</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-links-col">
+        <h3>Support</h3>
+        <ul>
+          <li><a href="#">Contact Us</a></li>
+          <li><a href="#">Shipping & Returns</a></li>
+          <li><a href="#">Order Tracking</a></li>
+          <li><a href="#">FAQ</a></li>
+          <li><a href="#">Store Locator</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-links-col">
+        <h3>About</h3>
+        <ul>
+          <li><a href="#about">Our Story</a></li>
+          <li><a href="#">The Book Blog</a></li>
+          <li><a href="#">Careers</a></li>
+          <li><a href="#">Affiliate Program</a></li>
+          <li><a href="#">Sustainability</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <div class="footer-bottom-container">
+        <p>&copy; 2026 PageTurn Books Inc. All rights reserved.</p>
+        <div class="footer-bottom-links">
+          <a href="#">Privacy Policy</a>
+          <a href="#">Terms of Service</a>
+          <a href="#">Accessibility</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Initialize Icons -->
+  <script>
+    lucide.createIcons();
+  </script>
+  
+</body>
+</html>
