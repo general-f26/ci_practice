@@ -1,0 +1,28 @@
+{
+  "name": "ci_practice",
+  "version": "1.0.0",
+  "description": "",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/general-f26/ci_practice.git"
+  },
+"overrides": {
+  "@lezer/lr": "1.4.13"
+},
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/general-f26/ci_practice/issues"
+  },
+  "homepage": "https://github.com/general-f26/ci_practice#readme",
+  "devDependencies": {
+    "htmlhint": "^1.9.2",
+    "parcel": "^2.16.4",
+    "stylelint": "^18.3.0"
+  }
+}
